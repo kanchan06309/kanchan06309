@@ -1,10 +1,7 @@
 <div align="center">
 
 # 👋 Hi, I'm Kanchan
-
 ### 💻 Software Developer | Computer Science Student
-
-**Code • Learn • Build • Grow**
 
 <br>
 
