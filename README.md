@@ -62,8 +62,6 @@ I'm currently strengthening my Data Structures & Algorithms skills while buildin
 
 <div align="center">
 
-### 🌱 Always learning. Always building.
-
-**Let's build something amazing together.** 🚀
+### 🌱 Always learning. Always building - **Let's build something amazing together.** 🚀
 
 </div>
