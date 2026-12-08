@@ -1,4 +1,4 @@
-<img src="./assets/Cozy Sunset Coding Profile Banner.png" width="100%" />
+<img src="./assets/Cozy Sunset Coding Profile.png" width="100%" />
 
 <div align="center">
   <p>
