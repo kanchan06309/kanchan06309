@@ -2,15 +2,15 @@
 
 <div align="center">
   <p>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+    <a href="https://github.com/kanchan06309" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
     &nbsp;
-    <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <a href="https://linkedin.com/in/kanchan-uikei-13879435a" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
     </a>
     &nbsp;
-    <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME" target="_blank">
+    <a href="https://leetcode.com/u/kanchan_06309" target="_blank">
       <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
     </a>
     &nbsp;
