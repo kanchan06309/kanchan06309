@@ -17,8 +17,13 @@
     <a href="mailto:kanchan.uikey455@gmail.com">
       <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
     </a>
+    &nbsp;
+    <a href="https://portfolio-ebon-three-94.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+    </a>
   </p>
 </div>
+
 
 <!-- Tech Stack Section -->
 <div align="center">
