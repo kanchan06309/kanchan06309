@@ -1,4 +1,4 @@
-<img src="./assets/Kanchan Uikey GitHub Heatmap Banner.png" width="100%" />
+<img src="./assets/Kanchan Uikey GitHub Banner.png" width="100%" />
 
 <div align="center">
   <p>
